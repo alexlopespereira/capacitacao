@@ -813,71 +813,141 @@ ano_mes,id_curso,tx_nome_curso,count
 2026-07,1395,IA - Aplicações no Governo Federal,389
 2026-08,107,Planejamento Estratégico para Organizações Públicas,139
 2026-08,153,Introdução à Lei Brasileira de Proteção de Dados Pessoais,699
-2026-08,270,Governança de Dados,117
-2026-08,290,Proteção de Dados Pessoais no Setor Público,542
-2026-08,343,Planejamento da Contratação de Soluções de TIC,57
-2026-08,367,Novas Tecnologias para a Transformação Digital,264
-2026-08,373,Liderança e Gestão De Equipes,446
-2026-08,377,Inteligência Artificial no Contexto do Serviço Público,598
-2026-08,406,Análise de dados como suporte à tomada de decisão,90
-2026-08,419,Transformação Digital no Serviço Público,114
-2026-08,529,"Como implementar a LGPD: bases, mecanismos e processos",233
+2026-08,270,Governança de Dados,118
+2026-08,290,Proteção de Dados Pessoais no Setor Público,544
+2026-08,343,Planejamento da Contratação de Soluções de TIC,58
+2026-08,367,Novas Tecnologias para a Transformação Digital,266
+2026-08,373,Liderança e Gestão De Equipes,447
+2026-08,377,Inteligência Artificial no Contexto do Serviço Público,601
+2026-08,406,Análise de dados como suporte à tomada de decisão,91
+2026-08,419,Transformação Digital no Serviço Público,115
+2026-08,529,"Como implementar a LGPD: bases, mecanismos e processos",235
 2026-08,534,Internet das coisas (IoT) aplicada para resolução de desafios,76
 2026-08,536,Governança de Dados na Transformação Digital,89
-2026-08,629,Aprendendo com Python,81
+2026-08,629,Aprendendo com Python,82
 2026-08,724,Gestão de Riscos em Projetos de Transformação Digital,94
 2026-08,787,Gestão de projetos,186
 2026-08,797,Automação de Processos através da RPA para Transformação Digital,184
 2026-08,802,Visualização de Dados Aplicada à Transformação Digital,41
-2026-08,810,Desvendando a Inteligência Artificial na Administração Pública,448
-2026-08,815,Storytelling com Dados para Comunicação Profissional de Sucesso,114
+2026-08,810,Desvendando a Inteligência Artificial na Administração Pública,451
+2026-08,815,Storytelling com Dados para Comunicação Profissional de Sucesso,115
 2026-08,861,Inteligência Artificial para simplificar o dia a dia,327
 2026-08,956,Inovando na Gestão de Projetos,102
-2026-08,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,333
+2026-08,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,335
 2026-08,1073,Segurança Cibernética: Controles 1 a 6 do CIS Controls,64
 2026-08,1088,A História da IA,176
-2026-08,1090,Ética em IA,290
-2026-08,1091,Inteligência Artificial Generativa,2486
+2026-08,1090,Ética em IA,291
+2026-08,1091,Inteligência Artificial Generativa,2491
 2026-08,1139,Colaboração com o Microsoft 365,125
 2026-08,1153,Fundamentos da Segurança Cibernética - Introdução ao CIS Controls,83
-2026-08,1167,IA Generativo da Microsoft - Copilot,2029
+2026-08,1167,IA Generativo da Microsoft - Copilot,2032
 2026-08,1263,Governo Data-Driven: transformação orientada por dados em governos,37
 2026-08,1304,Visão Geral da IA no Azure,10
 2026-08,1305,Fundamentos da Visão Computacional - IA do Azure,12
 2026-08,1328,Processamento de Linguagem Natural,24
-2026-08,1395,IA - Aplicações no Governo Federal,269
-2026-09,107,Planejamento Estratégico para Organizações Públicas,83
-2026-09,153,Introdução à Lei Brasileira de Proteção de Dados Pessoais,622
-2026-09,270,Governança de Dados,58
-2026-09,290,Proteção de Dados Pessoais no Setor Público,438
-2026-09,343,Planejamento da Contratação de Soluções de TIC,31
-2026-09,367,Novas Tecnologias para a Transformação Digital,138
-2026-09,373,Liderança e Gestão De Equipes,365
-2026-09,377,Inteligência Artificial no Contexto do Serviço Público,429
-2026-09,406,Análise de dados como suporte à tomada de decisão,54
-2026-09,419,Transformação Digital no Serviço Público,59
-2026-09,529,"Como implementar a LGPD: bases, mecanismos e processos",145
-2026-09,534,Internet das coisas (IoT) aplicada para resolução de desafios,43
-2026-09,536,Governança de Dados na Transformação Digital,54
-2026-09,629,Aprendendo com Python,42
-2026-09,724,Gestão de Riscos em Projetos de Transformação Digital,60
-2026-09,787,Gestão de projetos,92
-2026-09,797,Automação de Processos através da RPA para Transformação Digital,73
-2026-09,802,Visualização de Dados Aplicada à Transformação Digital,28
-2026-09,810,Desvendando a Inteligência Artificial na Administração Pública,286
-2026-09,815,Storytelling com Dados para Comunicação Profissional de Sucesso,61
-2026-09,861,Inteligência Artificial para simplificar o dia a dia,249
-2026-09,956,Inovando na Gestão de Projetos,89
-2026-09,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,231
-2026-09,1073,Segurança Cibernética: Controles 1 a 6 do CIS Controls,32
-2026-09,1088,A História da IA,102
-2026-09,1090,Ética em IA,346
-2026-09,1091,Inteligência Artificial Generativa,1338
-2026-09,1139,Colaboração com o Microsoft 365,69
-2026-09,1153,Fundamentos da Segurança Cibernética - Introdução ao CIS Controls,44
-2026-09,1167,IA Generativo da Microsoft - Copilot,1351
-2026-09,1263,Governo Data-Driven: transformação orientada por dados em governos,40
-2026-09,1304,Visão Geral da IA no Azure,16
-2026-09,1305,Fundamentos da Visão Computacional - IA do Azure,10
-2026-09,1328,Processamento de Linguagem Natural,14
-2026-09,1395,IA - Aplicações no Governo Federal,203
+2026-08,1395,IA - Aplicações no Governo Federal,270
+2026-09,107,Planejamento Estratégico para Organizações Públicas,116
+2026-09,153,Introdução à Lei Brasileira de Proteção de Dados Pessoais,822
+2026-09,270,Governança de Dados,88
+2026-09,290,Proteção de Dados Pessoais no Setor Público,605
+2026-09,343,Planejamento da Contratação de Soluções de TIC,40
+2026-09,367,Novas Tecnologias para a Transformação Digital,207
+2026-09,373,Liderança e Gestão De Equipes,525
+2026-09,377,Inteligência Artificial no Contexto do Serviço Público,626
+2026-09,406,Análise de dados como suporte à tomada de decisão,95
+2026-09,419,Transformação Digital no Serviço Público,78
+2026-09,529,"Como implementar a LGPD: bases, mecanismos e processos",200
+2026-09,534,Internet das coisas (IoT) aplicada para resolução de desafios,65
+2026-09,536,Governança de Dados na Transformação Digital,71
+2026-09,629,Aprendendo com Python,73
+2026-09,724,Gestão de Riscos em Projetos de Transformação Digital,73
+2026-09,787,Gestão de projetos,123
+2026-09,797,Automação de Processos através da RPA para Transformação Digital,124
+2026-09,802,Visualização de Dados Aplicada à Transformação Digital,45
+2026-09,810,Desvendando a Inteligência Artificial na Administração Pública,446
+2026-09,815,Storytelling com Dados para Comunicação Profissional de Sucesso,93
+2026-09,861,Inteligência Artificial para simplificar o dia a dia,356
+2026-09,956,Inovando na Gestão de Projetos,116
+2026-09,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,330
+2026-09,1073,Segurança Cibernética: Controles 1 a 6 do CIS Controls,46
+2026-09,1088,A História da IA,135
+2026-09,1090,Ética em IA,453
+2026-09,1091,Inteligência Artificial Generativa,1498
+2026-09,1139,Colaboração com o Microsoft 365,90
+2026-09,1153,Fundamentos da Segurança Cibernética - Introdução ao CIS Controls,71
+2026-09,1167,IA Generativo da Microsoft - Copilot,1465
+2026-09,1263,Governo Data-Driven: transformação orientada por dados em governos,54
+2026-09,1304,Visão Geral da IA no Azure,17
+2026-09,1305,Fundamentos da Visão Computacional - IA do Azure,11
+2026-09,1328,Processamento de Linguagem Natural,17
+2026-09,1395,IA - Aplicações no Governo Federal,292
+2026-10,107,Planejamento Estratégico para Organizações Públicas,62
+2026-10,153,Introdução à Lei Brasileira de Proteção de Dados Pessoais,632
+2026-10,270,Governança de Dados,79
+2026-10,290,Proteção de Dados Pessoais no Setor Público,427
+2026-10,343,Planejamento da Contratação de Soluções de TIC,17
+2026-10,367,Novas Tecnologias para a Transformação Digital,156
+2026-10,373,Liderança e Gestão De Equipes,359
+2026-10,377,Inteligência Artificial no Contexto do Serviço Público,397
+2026-10,406,Análise de dados como suporte à tomada de decisão,68
+2026-10,419,Transformação Digital no Serviço Público,51
+2026-10,529,"Como implementar a LGPD: bases, mecanismos e processos",151
+2026-10,534,Internet das coisas (IoT) aplicada para resolução de desafios,46
+2026-10,536,Governança de Dados na Transformação Digital,50
+2026-10,629,Aprendendo com Python,57
+2026-10,724,Gestão de Riscos em Projetos de Transformação Digital,52
+2026-10,787,Gestão de projetos,72
+2026-10,797,Automação de Processos através da RPA para Transformação Digital,113
+2026-10,802,Visualização de Dados Aplicada à Transformação Digital,48
+2026-10,810,Desvendando a Inteligência Artificial na Administração Pública,340
+2026-10,815,Storytelling com Dados para Comunicação Profissional de Sucesso,87
+2026-10,861,Inteligência Artificial para simplificar o dia a dia,275
+2026-10,956,Inovando na Gestão de Projetos,74
+2026-10,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,185
+2026-10,1073,Segurança Cibernética: Controles 1 a 6 do CIS Controls,37
+2026-10,1088,A História da IA,121
+2026-10,1090,Ética em IA,294
+2026-10,1091,Inteligência Artificial Generativa,333
+2026-10,1139,Colaboração com o Microsoft 365,69
+2026-10,1153,Fundamentos da Segurança Cibernética - Introdução ao CIS Controls,59
+2026-10,1167,IA Generativo da Microsoft - Copilot,166
+2026-10,1263,Governo Data-Driven: transformação orientada por dados em governos,25
+2026-10,1304,Visão Geral da IA no Azure,12
+2026-10,1305,Fundamentos da Visão Computacional - IA do Azure,9
+2026-10,1328,Processamento de Linguagem Natural,26
+2026-10,1395,IA - Aplicações no Governo Federal,223
+2026-11,107,Planejamento Estratégico para Organizações Públicas,34
+2026-11,153,Introdução à Lei Brasileira de Proteção de Dados Pessoais,269
+2026-11,270,Governança de Dados,47
+2026-11,290,Proteção de Dados Pessoais no Setor Público,285
+2026-11,343,Planejamento da Contratação de Soluções de TIC,9
+2026-11,367,Novas Tecnologias para a Transformação Digital,90
+2026-11,373,Liderança e Gestão De Equipes,192
+2026-11,377,Inteligência Artificial no Contexto do Serviço Público,279
+2026-11,406,Análise de dados como suporte à tomada de decisão,79
+2026-11,419,Transformação Digital no Serviço Público,47
+2026-11,529,"Como implementar a LGPD: bases, mecanismos e processos",91
+2026-11,534,Internet das coisas (IoT) aplicada para resolução de desafios,31
+2026-11,536,Governança de Dados na Transformação Digital,25
+2026-11,629,Aprendendo com Python,40
+2026-11,724,Gestão de Riscos em Projetos de Transformação Digital,21
+2026-11,787,Gestão de projetos,54
+2026-11,797,Automação de Processos através da RPA para Transformação Digital,60
+2026-11,802,Visualização de Dados Aplicada à Transformação Digital,18
+2026-11,810,Desvendando a Inteligência Artificial na Administração Pública,223
+2026-11,815,Storytelling com Dados para Comunicação Profissional de Sucesso,38
+2026-11,861,Inteligência Artificial para simplificar o dia a dia,167
+2026-11,956,Inovando na Gestão de Projetos,55
+2026-11,976,Introdução à Ciência de Dados - Conceitos e Ferramentas,159
+2026-11,1073,Segurança Cibernética: Controles 1 a 6 do CIS Controls,26
+2026-11,1088,A História da IA,139
+2026-11,1090,Ética em IA,199
+2026-11,1091,Inteligência Artificial Generativa,250
+2026-11,1139,Colaboração com o Microsoft 365,55
+2026-11,1153,Fundamentos da Segurança Cibernética - Introdução ao CIS Controls,33
+2026-11,1167,IA Generativo da Microsoft - Copilot,105
+2026-11,1263,Governo Data-Driven: transformação orientada por dados em governos,14
+2026-11,1304,Visão Geral da IA no Azure,7
+2026-11,1305,Fundamentos da Visão Computacional - IA do Azure,6
+2026-11,1328,Processamento de Linguagem Natural,18
+2026-11,1395,IA - Aplicações no Governo Federal,141
